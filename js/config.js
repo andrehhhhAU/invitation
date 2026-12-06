@@ -113,7 +113,7 @@ window.INVITE_CONFIG = {
     "Roxanne Dela Cruz",
     "Cecil Olesco",
     "Shaila Javier",
-    "Ruffa Dalampasoc",
+    "Ruffa Dalampasig",
     "Dianne Dalindin",
     "Alyssa Nicole Sta Ana",
     "Vina Coloma",
