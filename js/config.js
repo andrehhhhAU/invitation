@@ -69,12 +69,12 @@ window.INVITE_CONFIG = {
      fields: the entry IDs from the form's pre-filled link.
      Leave actionUrl empty ("") and answers are only saved in localStorage. */
   googleForm: {
-    actionUrl: "https://docs.google.com/forms/d/e/1FAIpQLSevlj7-Y196gHjxLkO1bXEYfd_oWDh08yeKiCumwApHhuhcog/formResponse",
+    actionUrl: "https://docs.google.com/forms/d/e/1FAIpQLSco_OqvOp1-L3kvb-6sJ_MmP-lFWTvn7tGGdO2-bRQDwRg2zQ/formResponse",
     fields: {
-      name: "entry.517274785",
-      attendance: "entry.1871493384",
-      guests: "entry.1412367095",
-      message: "entry.1057321095"
+      name: "entry.937902673",
+      attendance: "entry.924809838",
+      guests: "entry.877125719",
+      message: "entry.1624571763"
     }
   },
 
