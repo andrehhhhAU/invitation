@@ -69,12 +69,12 @@ window.INVITE_CONFIG = {
      fields: the entry IDs from the form's pre-filled link.
      Leave actionUrl empty ("") and answers are only saved in localStorage. */
   googleForm: {
-    actionUrl: "https://docs.google.com/forms/d/e/1FAIpQLSco_OqvOp1-L3kvb-6sJ_MmP-lFWTvn7tGGdO2-bRQDwRg2zQ/formResponse",
+    actionUrl: "https://docs.google.com/forms/d/e/1FAIpQLSevlj7-Y196gHjxLkO1bXEYfd_oWDh08yeKiCumwApHhuhcog/formResponse",
     fields: {
-      name: "entry.937902673",
-      attendance: "entry.924809838",
-      guests: "entry.877125719",
-      message: "entry.1624571763"
+      name: "entry.517274785",
+      attendance: "entry.1871493384",
+      guests: "entry.1412367095",
+      message: "entry.1057321095"
     }
   },
 
@@ -106,7 +106,8 @@ window.INVITE_CONFIG = {
     "Eric Montejo",
     "Jayvee Tugano",
     "Ar Ar Rabanera",
-    "Lawrence Ebuenga"
+    "Lawrence Ebuenga",
+    "Cedric Roderos"
   ],
   ninangs: [
     "Roxanne Dela Cruz",
@@ -123,7 +124,8 @@ window.INVITE_CONFIG = {
     "Katerina Tapispisan",
     "Ella Guevarra",
     "Tanya Evangelista",
-    "Ayanne Vargas"
+    "Ayanne Vargas",
+    "Mae Canicula"
   ],
 
   /* ------------------------------------------------------------------ */
@@ -145,8 +147,9 @@ window.INVITE_CONFIG = {
   /* musicTitle: the name shown on the player.                           */
   /* musicCredit: optional small line under the player, e.g. an artist   */
   /*   or licence note. Leave "" to show nothing.                        */
-  /* The music tries to start as soon as the link opens. Browsers that    */
-  /*   block sound until a tap fall back to the first tap or keypress.    */
+  /* The song is assets/music.mp3: the first 35 seconds of the track,     */
+  /*   with a short fade in and out. It loops forever and never starts    */
+  /*   by itself; a guest has to press play.                             */
   /* ------------------------------------------------------------------ */
   musicFile: "assets/music.mp3",
   musicTitle: "Little Boss Theme",
