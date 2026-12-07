@@ -99,7 +99,6 @@ window.INVITE_CONFIG = {
   ninongs: [
     "John Lord Guevarra",
     "Bryan Perito",
-    "Prince Defeo",
     "Roel Alvero",
     "Augusto Egana",
     "John Matt De Leon",
@@ -120,7 +119,6 @@ window.INVITE_CONFIG = {
     "Margie Garcia",
     "Marsha Cascasa",
     "Russel Garcia",
-    "Kate Guevarra",
     "Katerina Tapispisan",
     "Ella Guevarra",
     "Tanya Evangelista",
